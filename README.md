@@ -1,6 +1,6 @@
 **HI! I'm Yatta!** 
 
-I love my Looey and Blot so much!! You will find me with them almost constantly!! 
+_I love my Looey and Blot so much!! You will find me with them almost constantly!!_
 
 DO NOT COPY/INSPO UNLESS FRIEND PLEASE
 
